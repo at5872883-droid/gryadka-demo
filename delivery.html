@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Доставка и оплата — Грядка</title>
+<meta name="description" content="Доставка «Грядки»: зоны, тарифы, окна и оплата. Проверка индекса работает прямо на странице. Демо-кейс для портфолио.">
+<meta name="theme-color" content="#0B1F15">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230B1F15'/%3E%3Cpath d='M16 7v18M7 16h18M9.6 9.6l12.8 12.8M22.4 9.6L9.6 22.4' stroke='%23D8F26B' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="delivery">
+<div class="veil is-covering" aria-hidden="true"></div>
+
+<main id="top">
+
+  <section class="page-head">
+    <div class="page-head__bg" aria-hidden="true"><img src="assets/milk.jpg" alt=""></div>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span>/</span><span>Доставка</span>
+      </nav>
+      <h1>Доставим<br>к ужину</h1>
+      <p>Курьер едет по городу каждый день с 9:00 до 21:00. Заказ до 1 500 ₽ — 149 ₽, дальше доставка бесплатная. Окно выбираете сами.</p>
+      <div class="page-head__meta">
+        <span class="chip-light">60 минут по центру</span>
+        <span class="chip-light">0 ₽ от 1 500 ₽</span>
+        <span class="chip-light">Ежедневно 9:00–21:00</span>
+      </div>
+    </div>
+    <svg class="page-head__deco" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4v24M4 16h24M7.5 7.5l17 17M24.5 7.5l-17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </section>
+
+  <section class="block" aria-labelledby="checkTitle">
+    <div class="wrap delivery__grid">
+      <div class="reveal">
+        <h2 id="checkTitle" style="font-size:clamp(28px,4vw,48px);margin-bottom:16px">Проверим,<br>довезём ли</h2>
+        <p style="color:var(--muted);max-width:44ch;font-size:15px;line-height:1.6">Введите индекс — покажем ближайшее окно доставки. Проверка работает прямо на странице: это демо-кейс, заявка никуда не уходит.</p>
+        <form class="form" data-zip-form novalidate>
+          <label class="sr-only" for="zip">Индекс доставки</label>
+          <input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="Индекс, например 190000" maxlength="6">
+          <button class="btn btn--dark" type="submit" data-magnetic>Проверить</button>
+        </form>
+        <p class="form-msg" data-zip-msg role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="delivery__side reveal" style="--d:.08s">
+        <div class="wm-tiles" aria-hidden="true" data-wm></div>
+        <div style="position:relative;z-index:2">
+          <h3>Курьер едет по городу каждый день с 9:00 до 21:00</h3>
+          <p style="margin-top:10px">Заказ до 1 500 ₽ — 149 ₽. Дальше доставка бесплатная.</p>
+        </div>
+        <div class="zones" id="zones" style="position:relative;z-index:2">
+          <span class="zone">Центр</span>
+          <span class="zone">У реки</span>
+          <span class="zone">Заводской</span>
+          <span class="zone">Сосновка</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block--tight" aria-labelledby="zonesTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="zonesTitle" style="font-size:clamp(26px,3.6vw,44px)">Зоны</h2>
+        <p>Время считается от сборки заказа, а не от звонка. В отдалённые районы ездим по расписанию.</p>
+      </div>
+      <div class="zone-grid">
+        <div class="zone-card reveal" style="--d:.02s"><b>Центр</b><span>Петроградская, Центральный, Адмиралтейский</span><em>60 минут</em></div>
+        <div class="zone-card reveal" style="--d:.06s"><b>У реки</b><span>Васильевский, Охта, набережные</span><em>60–90 минут</em></div>
+        <div class="zone-card reveal" style="--d:.1s"><b>Заводской</b><span>Спальная часть за вокзалом</span><em>90 минут</em></div>
+        <div class="zone-card reveal" style="--d:.14s"><b>Сосновка</b><span>Дальний район, доставка по расписанию</span><em>Вт и Пт, 15:00–21:00</em></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block--tight">
+    <div class="wrap">
+      <div class="reveal">
+        <table class="table">
+          <caption>Тарифы</caption>
+          <thead><tr><th scope="col">Сумма заказа</th><th scope="col">Доставка</th><th scope="col">Ближайшее окно</th></tr></thead>
+          <tbody>
+            <tr><td>до 1 500 ₽</td><td><b>149 ₽</b></td><td>сегодня, 18:00–21:00</td></tr>
+            <tr><td>от 1 500 ₽</td><td><b>0 ₽</b></td><td>сегодня, 18:00–21:00</td></tr>
+            <tr><td>подписка «Корзина на неделю»</td><td><b>0 ₽</b></td><td>по расписанию подписки</td></tr>
+            <tr><td>самовывоз из лавки</td><td><b>0 ₽</b></td><td>ежедневно, 9:00–21:00</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">Оплата — картой онлайн, переводом или наличными курьеру. Чек приходит на почту сразу после оплаты.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="faqTitle" style="font-size:clamp(26px,3.6vw,44px)">Вопросы</h2>
+        <p>Четыре вещи, которые спрашивают чаще всего.</p>
+      </div>
+      <div class="acc reveal">
+        <div class="acc__item is-open">
+          <button class="acc__btn" aria-expanded="true"><span>Можно выбрать время?</span><span class="acc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc__panel"><div><p>Да, при оформлении выбираете трёхчасовое окно на сегодня или на завтра. Курьер звонит за 15 минут и ждёт не больше десяти.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__btn" aria-expanded="false"><span>Что если продукты помялись?</span><span class="acc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc__panel"><div><p>Сфотографируйте и напишите в лавку в течение суток. Вернём деньги за позицию или заменим её в следующей доставке — без чеков и объяснений.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__btn" aria-expanded="false"><span>Как вы храните продукты в пути?</span><span class="acc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc__panel"><div><p>Молочное и зелень — в термобоксах со льдом, хлеб — отдельно в бумаге, чтобы не отсырел. Овощи едут в крафтовых пакетах.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__btn" aria-expanded="false"><span>Отдаёте ли заказ без контакта?</span><span class="acc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc__panel"><div><p>Да, отметьте это при оформлении — оставим пакеты у двери и пришлём фото в мессенджер.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="quote reveal">
+        <div class="quote__mark" aria-hidden="true">«</div>
+        <div>
+          <p>Соберите корзину до 19:00 — привезём сегодня.</p>
+          <span>Демо-кейс · заказы не отправляются</span>
+          <div class="hero__actions" style="margin-top:22px">
+            <a class="btn btn--dark" href="catalog.html" data-magnetic>Открыть витрину</a>
+            <a class="btn btn--line" href="subscription.html">Подписка на неделю</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

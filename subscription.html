@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Подписка на неделю — Грядка</title>
+<meta name="description" content="Подписка «Грядки»: сезонная корзина продуктов раз в неделю или раз в две недели. Состав меняется, пауза — в один клик. Демо-кейс для портфолио.">
+<meta name="theme-color" content="#0B1F15">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230B1F15'/%3E%3Cpath d='M16 7v18M7 16h18M9.6 9.6l12.8 12.8M22.4 9.6L9.6 22.4' stroke='%23D8F26B' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="subscription">
+<div class="veil is-covering" aria-hidden="true"></div>
+
+<main id="top">
+
+  <section class="page-head">
+    <div class="page-head__bg" aria-hidden="true"><img src="assets/bread.jpg" alt=""></div>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span>/</span><span>Подписка</span>
+      </nav>
+      <h1>Корзина<br>на неделю</h1>
+      <p>Один раз настроили — и продукты приезжают сами. Состав меняется по сезону, пауза — в один клик, доставка уже включена.</p>
+      <div class="page-head__meta">
+        <span class="chip-light">12–14 позиций</span>
+        <span class="chip-light">Доставка включена</span>
+        <span class="chip-light">Пауза в один клик</span>
+      </div>
+    </div>
+    <svg class="page-head__deco" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4v24M4 16h24M7.5 7.5l17 17M24.5 7.5l-17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </section>
+
+  <section class="block" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="plansTitle" style="font-size:clamp(26px,3.8vw,46px)">Выберите ритм</h2>
+        <p>Чем чаще корзина, тем больше сезонных позиций в ней оказывается. Обе можно поставить на паузу в любой момент.</p>
+      </div>
+      <div class="plans reveal">
+        <button class="plan is-active" data-mode="weekly" type="button" aria-pressed="true">
+          <span class="plan__tag">Выгодно</span>
+          <h3>Каждую неделю</h3>
+          <p>Свежие овощи и хлеб к выходным. Самый гибкий состав.</p>
+          <b data-plan-price>2 490 ₽</b>
+          <em>за неделю · доставка включена</em>
+        </button>
+        <button class="plan" data-mode="biweekly" type="button" aria-pressed="false">
+          <h3>Раз в две недели</h3>
+          <p>Для небольшой семьи: половина корзины уходит в заморозку и кладовую.</p>
+          <b data-plan-price>1 380 ₽</b>
+          <em>за две недели · доставка включена</em>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sub block" aria-labelledby="subTitle">
+    <div class="wm-tiles" aria-hidden="true" data-wm></div>
+    <div class="wrap sub__grid">
+      <div class="reveal">
+        <h2 id="subTitle">Что в корзине</h2>
+        <p class="lead">Сезонный набор, который собираем сами: овощи, зелень, молочное и хлеб. Каждый вторник состав меняется — вы видите его заранее и можете что-то заменить.</p>
+        <ul class="sub__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg>12–14 позиций: овощи, молочное, хлеб</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg>Сезонные замены без доплат</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg>Доставка включена, окно — на ваш выбор</li>
+        </ul>
+      </div>
+
+      <div class="sub__card reveal" style="--d:.1s">
+        <div class="toggle" data-mode="weekly" id="subToggle" role="group" aria-label="Частота доставки">
+          <span class="toggle__thumb" aria-hidden="true"></span>
+          <button class="is-active" data-mode="weekly" aria-pressed="true">Каждую неделю</button>
+          <button data-mode="biweekly" aria-pressed="false">Раз в две недели</button>
+        </div>
+        <div class="price-big" id="subPrice"><b>2 490 ₽</b><span id="subUnit">/ неделя</span></div>
+        <p class="sub__note" id="subNote">12–14 позиций · доставка включена · пауза в один клик</p>
+        <button class="btn btn--primary" id="subAdd" data-magnetic>
+          Добавить в корзину
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="insideTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="insideTitle" style="font-size:clamp(26px,3.6vw,44px)">Обычно внутри</h2>
+        <p>Пример состава этой недели. В следующий вторник что-то заменим — по сезону и по погоде.</p>
+      </div>
+      <div class="plan-items reveal">
+        <div class="plan-item"><img src="assets/tomato.jpg" alt="Помидоры на ветке"><div><b>Помидоры на ветке</b><span>1 кг · ферма «Сосновка»</span></div></div>
+        <div class="plan-item"><img src="assets/avocado.jpg" alt="Авокадо Хасс"><div><b>Авокадо Хасс</b><span>2 шт · спелое</span></div></div>
+        <div class="plan-item"><img src="assets/basil.jpg" alt="Базилик зелёный"><div><b>Базилик зелёный</b><span>пучок · 40 г</span></div></div>
+        <div class="plan-item"><img src="assets/bread.jpg" alt="Хлеб на закваске"><div><b>Хлеб на закваске</b><span>750 г · из печи</span></div></div>
+        <div class="plan-item"><img src="assets/milk.jpg" alt="Молоко цельное"><div><b>Молоко цельное</b><span>1 л · 3,6%</span></div></div>
+        <div class="plan-item"><img src="assets/eggs.jpg" alt="Яйца деревенские"><div><b>Яйца деревенские</b><span>10 шт · С0</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block steps" aria-labelledby="howTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="howTitle" style="font-size:clamp(26px,3.6vw,44px)">Как это работает</h2>
+        <p>Подписка не блокирует аккаунт и не требует предоплаты за месяцы вперёд.</p>
+      </div>
+      <div class="steps__grid">
+        <div class="step reveal" style="--d:.02s"><div class="step__num mono">01</div><h3>Настраиваете ритм</h3><p>Раз в неделю или раз в две. Меняете в любой момент — состав и частота не связаны.</p></div>
+        <div class="step reveal" style="--d:.08s"><div class="step__num mono">02</div><h3>Собираем по сезону</h3><p>Каждый вторник публикуем состав. Что-то не любите — уберите до вечера понедельника.</p></div>
+        <div class="step reveal" style="--d:.14s"><div class="step__num mono">03</div><h3>Привозим в ваше окно</h3><p>Окно фиксированное, но его можно сдвинуть за сутки. Курьер звонит за 15 минут.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="faqTitle" style="font-size:clamp(26px,3.6vw,44px)">Вопросы</h2>
+        <p>Коротко о деньгах, паузе и заменах.</p>
+      </div>
+      <div class="acc reveal">
+        <div class="acc__item is-open">
+          <button class="acc__btn" aria-expanded="true"><span>Можно поставить на паузу?</span><span class="acc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc__panel"><div><p>Да, в один клик в личном кабинете. Пропущенная неделя не списывается, а следующая приезжает по расписанию.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__btn" aria-expanded="false"><span>Что если продукт не нравится?</span><span class="acc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc__panel"><div><p>Уберите его из состава до вечера понедельника — замена бесплатная. Если забыли, напишите в лавку: вернём деньги за позицию.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__btn" aria-expanded="false"><span>Когда списываются деньги?</span><span class="acc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc__panel"><div><p>В день сборки, после того как вы подтвердили состав. Никаких предоплат за месяцы вперёд.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="quote reveal">
+        <div class="quote__mark" aria-hidden="true">«</div>
+        <div>
+          <p>Оформите корзину — и забудьте про список покупок.</p>
+          <span>Демо-кейс · подписка не оформляется</span>
+          <div class="hero__actions" style="margin-top:22px">
+            <a class="btn btn--dark" href="catalog.html" data-magnetic>Открыть витрину</a>
+            <a class="btn btn--line" href="delivery.html">Доставка и оплата</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

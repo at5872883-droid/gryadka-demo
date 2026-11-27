@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Витрина — Грядка</title>
+<meta name="description" content="Витрина «Грядки»: овощи, молочное, хлеб и кладовая. Фильтры по полкам, поиск и сортировка по цене. Демо-кейс для портфолио.">
+<meta name="theme-color" content="#0B1F15">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230B1F15'/%3E%3Cpath d='M16 7v18M7 16h18M9.6 9.6l12.8 12.8M22.4 9.6L9.6 22.4' stroke='%23D8F26B' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="catalog">
+<div class="veil is-covering" aria-hidden="true"></div>
+
+<main id="top">
+
+  <section class="page-head">
+    <div class="page-head__bg" aria-hidden="true"><img src="assets/hero.jpg" alt=""></div>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span>/</span><span>Витрина</span>
+      </nav>
+      <h1>Всё, что<br>на полке</h1>
+      <p>Восемь позиций, которые приехали не позже вчерашнего утра. Фильтруйте по полкам, ищите по названию и собирайте корзину — доставим за 60 минут.</p>
+      <div class="page-head__meta">
+        <span class="chip-light">Доставка 60 минут</span>
+        <span class="chip-light">0 ₽ от 1 500 ₽</span>
+        <span class="chip-light">Свежесть — вчерашняя</span>
+      </div>
+    </div>
+    <svg class="page-head__deco" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4v24M4 16h24M7.5 7.5l17 17M24.5 7.5l-17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </section>
+
+  <section class="catalog" aria-labelledby="gridTitle">
+    <div class="wrap">
+      <h2 class="sr-only" id="gridTitle">Товары</h2>
+
+      <div class="catalog__bar">
+        <div class="filters" role="group" aria-label="Фильтр по полкам">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">Все<i>8</i></button>
+          <button class="chip" data-filter="veg" aria-pressed="false">Овощи и фрукты<i>4</i></button>
+          <button class="chip" data-filter="dairy" aria-pressed="false">Молочное<i>2</i></button>
+          <button class="chip" data-filter="bread" aria-pressed="false">Пекарня<i>1</i></button>
+          <button class="chip" data-filter="pantry" aria-pressed="false">Кладовая<i>1</i></button>
+        </div>
+        <span class="count-label" id="countLabel">8 позиций</span>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+          <label class="sr-only" for="search">Поиск по витрине</label>
+          <input id="search" type="search" placeholder="Найти продукт — например, хлеб" autocomplete="off">
+        </div>
+        <div class="sort" role="group" aria-label="Сортировка">
+          <span class="sort__label">Сначала</span>
+          <button data-sort="default" class="is-active">по полке</button>
+          <button data-sort="cheap">дешевле</button>
+          <button data-sort="rich">дороже</button>
+        </div>
+      </div>
+
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="block block--tight" aria-labelledby="freshTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="freshTitle" style="font-size:clamp(26px,3.4vw,40px)">Что значит «свежее»</h2>
+        <p>Три правила, по которым собираем каждую полку — от поля до вашего холодильника.</p>
+      </div>
+      <div class="steps__grid">
+        <div class="step reveal" style="--d:.02s">
+          <div class="step__num mono">01</div>
+          <h3>Утро на ферме</h3>
+          <p>Урожай снимают в день отправки. Между грядкой и витриной — не больше суток.</p>
+        </div>
+        <div class="step reveal" style="--d:.08s">
+          <div class="step__num mono">02</div>
+          <h3>Холодная цепочка</h3>
+          <p>Молочное и зелень едут в термобоксах. Температуру проверяем на каждой точке.</p>
+        </div>
+        <div class="step reveal" style="--d:.14s">
+          <div class="step__num mono">03</div>
+          <h3>Сортировка руками</h3>
+          <p>Каждую партию перебираем: мятое и перезрелое на полку не попадает.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="quote reveal">
+        <div class="quote__mark" aria-hidden="true">«</div>
+        <div>
+          <p>Не нашли продукт? Напишите — привезём под заказ к следующей поставке.</p>
+          <span>Демо-кейс · заявки не отправляются</span>
+          <div class="hero__actions" style="margin-top:22px">
+            <a class="btn btn--dark" href="mailto:privet@gryadka.example" data-magnetic>Написать в лавку</a>
+            <a class="btn btn--line" href="subscription.html">Собрать корзину на неделю</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<noscript><p style="padding:120px 24px 40px;text-align:center">Витрина собирается скриптом — включите JavaScript, чтобы увидеть товары и корзину.</p></noscript>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

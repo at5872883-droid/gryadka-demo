@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Товар — Грядка</title>
+<meta name="description" content="Карточка товара «Грядки»: цена, происхождение, хранение и доставка. Демо-кейс для портфолио.">
+<meta name="theme-color" content="#0B1F15">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230B1F15'/%3E%3Cpath d='M16 7v18M7 16h18M9.6 9.6l12.8 12.8M22.4 9.6L9.6 22.4' stroke='%23D8F26B' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="product">
+<div class="veil is-covering" aria-hidden="true"></div>
+
+<main id="top" data-product>
+
+  <section class="product" aria-labelledby="pName">
+    <div class="wrap">
+      <nav class="crumbs" style="color:var(--muted);margin-bottom:26px" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span>/</span>
+        <a href="catalog.html" data-p-catlink>Витрина</a><span>/</span>
+        <span data-p-crumb>Товар</span>
+      </nav>
+
+      <div class="product__grid">
+        <div class="product__media">
+          <img data-p-img src="assets/tomato.jpg" alt="Помидоры на ветке">
+          <span class="product__badge" data-p-badge>Хит</span>
+        </div>
+
+        <div class="product__panel">
+          <h1 id="pName" data-p-name>Помидоры на ветке</h1>
+
+          <div class="product__meta">
+            <span class="chip" data-p-cat>Овощи и фрукты</span>
+            <span class="chip" data-p-meta>1 кг · ферма «Сосновка»</span>
+          </div>
+
+          <div class="product__price">
+            <b data-p-price>390 ₽</b>
+            <span data-p-unit>1 кг</span>
+          </div>
+
+          <div class="product__buy">
+            <div class="qty-lg">
+              <button type="button" data-qty-dec aria-label="Уменьшить количество">−</button>
+              <b data-qty>1</b>
+              <button type="button" data-qty-inc aria-label="Увеличить количество">+</button>
+            </div>
+            <button class="btn btn--dark" type="button" data-buy data-magnetic>
+              Добавить в корзину
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+
+          <p class="product__note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.7"/><circle cx="17.5" cy="18" r="1.7"/></svg>
+            Доставим сегодня с 18:00 до 21:00. Бесплатно от 1 500 ₽ — сейчас бесплатно.
+          </p>
+
+          <p class="product__note" style="margin-top:14px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 7.7 8 9 4.6-1.3 8-4.5 8-9V6l-8-3Z"/><path d="m8.6 12.2 2.3 2.3 4.5-4.6"/></svg>
+            Свежесть проверяем при сборке. Если что-то не так — вернём деньги без вопросов.
+          </p>
+
+          <dl class="specs">
+            <div><dt>Откуда</dt><dd data-p-farm>Ферма «Сосновка»</dd></div>
+            <div><dt>Хранение</dt><dd data-p-shelf>5 дней</dd></div>
+            <div><dt>Происхождение</dt><dd data-p-origin>Россия</dd></div>
+          </dl>
+
+          <p style="margin-top:22px;color:var(--muted);font-size:14.5px;line-height:1.65;max-width:52ch" data-p-desc>Описание товара.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0" aria-labelledby="detailsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="detailsTitle" style="font-size:clamp(26px,3.4vw,40px)">Детали</h2>
+        <p>Коротко о том, как товар попадает в корзину и что с ним делать дома.</p>
+      </div>
+      <div class="acc reveal">
+        <div class="acc__item is-open">
+          <button class="acc__btn" aria-expanded="true"><span>Состав и хранение</span><span class="acc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc__panel"><div><p>Один ингредиент — и никаких добавок. Держите в бумажном пакете или контейнере с доступом воздуха: так продукт остаётся свежим дольше. Мыть — непосредственно перед едой.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__btn" aria-expanded="false"><span>Доставка и упаковка</span><span class="acc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc__panel"><div><p>Едем с 9:00 до 21:00. Курьер звонит за 15 минут, заказ можно оставить у двери. Упаковка — крафт и термобокс, которые мы забираем при следующей доставке.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__btn" aria-expanded="false"><span>Если что-то не понравилось</span><span class="acc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc__panel"><div><p>Напишите в лавку в течение суток — вернём деньги за позицию или заменим её в следующей доставке. Никаких чеков и объяснений.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0" aria-labelledby="relTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="relTitle" style="font-size:clamp(26px,3.4vw,40px)">Из той же полки</h2>
+        <p>Три позиции, которые часто берут вместе с этим товаром.</p>
+      </div>
+      <div class="grid grid--3" data-related></div>
+    </div>
+  </section>
+
+</main>
+
+<noscript><p style="padding:120px 24px 40px;text-align:center">Карточка товара собирается скриптом — включите JavaScript.</p></noscript>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
